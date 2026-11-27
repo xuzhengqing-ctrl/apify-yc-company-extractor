@@ -1,0 +1,68 @@
+{
+  "title": "YC Company Directory Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keyword": {
+      "title": "Search Keyword",
+      "type": "string",
+      "description": "Optional keyword to match in company name, one-liner, description, industry, or tags (e.g., AI, agent, payments).",
+      "editor": "textfield",
+      "default": ""
+    },
+    "batch": {
+      "title": "YC Batch",
+      "type": "string",
+      "description": "Optional YC batch filter (e.g., Fall 2026, Summer 2026, Winter 2026, S26, W26). Leave empty for all batches.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "industry": {
+      "title": "Industry",
+      "type": "string",
+      "description": "Optional industry filter (e.g., B2B, Fintech, Healthcare, Consumer, Industrials).",
+      "editor": "textfield",
+      "default": ""
+    },
+    "status": {
+      "title": "Company Status",
+      "type": "string",
+      "description": "Filter startups by current operational status.",
+      "editor": "select",
+      "default": "All",
+      "enum": ["All", "Active", "Acquired", "Public", "Inactive"],
+      "enumTitles": ["All Statuses", "Active", "Acquired", "Public", "Inactive"]
+    },
+    "onlyHiring": {
+      "title": "Only Actively Hiring",
+      "type": "boolean",
+      "description": "Return only companies that are currently hiring.",
+      "editor": "checkbox",
+      "default": false
+    },
+    "onlyTopCompanies": {
+      "title": "Only Top YC Companies",
+      "type": "boolean",
+      "description": "Return only companies marked as YC Top Companies.",
+      "editor": "checkbox",
+      "default": false
+    },
+    "minTeamSize": {
+      "title": "Minimum Team Size",
+      "type": "integer",
+      "description": "Minimum number of team members (set 0 for no limit).",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0
+    },
+    "maxItems": {
+      "title": "Maximum Companies to Extract",
+      "type": "integer",
+      "description": "Maximum number of company records to output.",
+      "editor": "number",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 10000
+    }
+  }
+}
