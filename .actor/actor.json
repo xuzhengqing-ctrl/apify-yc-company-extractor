@@ -8,33 +8,9 @@
     "templateId": "python-start"
   },
   "input": "./input_schema.json",
+  "output": "./output_schema.json",
   "dockerfile": "../Dockerfile",
   "storages": {
-    "dataset": {
-      "actorSpecification": 1,
-      "title": "Y Combinator Startups",
-      "views": {
-        "overview": {
-          "title": "Overview",
-          "transformation": {
-            "fields": [
-              "name",
-              "batch",
-              "status",
-              "isHiring",
-              "teamSize",
-              "industry",
-              "oneLiner",
-              "website",
-              "locations",
-              "ycUrl"
-            ]
-          },
-          "display": {
-            "component": "table"
-          }
-        }
-      }
-    }
+    "dataset": "./dataset_schema.json"
   }
 }

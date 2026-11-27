@@ -1,0 +1,26 @@
+{
+  "actorSpecification": 1,
+  "title": "Y Combinator Startups",
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "name",
+          "batch",
+          "status",
+          "isHiring",
+          "teamSize",
+          "industry",
+          "oneLiner",
+          "website",
+          "locations",
+          "ycUrl"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}
